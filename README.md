@@ -1,0 +1,2 @@
+# SpeedyHr
+Wirtschaftsinformatikprojekt 1
